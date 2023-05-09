@@ -16,4 +16,4 @@ Bikes on hand. Said to be on hand, in valet, at valet, or in corral. I prefer "a
 
 Time.  "Time" typically refers to a time of day in HHMM.  Lengths of time are better referred to as duration than length.
 
-Block: a period of time in which tag actions are aggregated, as on the paper tracking sheets.
+Timeblock: a period of time in which tag actions are aggregated, as on the paper tracking sheets.  When context allows, can be shortened to "block".
