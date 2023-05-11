@@ -1,4 +1,4 @@
-Ties to issue 
+Ties to issue #59
 
 # Proposed (draft) Style Guide for Colours
 
