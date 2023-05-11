@@ -1,4 +1,4 @@
-Ties to issue #59
+Ties to [issue #59](https://github.com/ironwoodcall/TagTracker/issues/59)
 
 # Proposed (draft) Style Guide for Colours
 
