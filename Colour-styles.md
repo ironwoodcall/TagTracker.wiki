@@ -31,6 +31,6 @@ Tags could perhaps be black on white (so they sort of look like an object to the
 ## Errors and warnings
 Errors: yellow on red
 
-Warnings: 
+Warnings: red on black
 
 
