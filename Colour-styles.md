@@ -12,10 +12,13 @@ If we come up with names of styles (prompt, title, normal, highlighted, tag, ...
 yellow on black
 
 ## Titles
-cyan on black
+green on black
 
 ## Normal line items
+white on black
+
 ## Highlighted line items (e.g. "Total" at bottom of a list)
+bright white on black (or cyan on black)
 
 ## Tags
 Let's NOT try to mimic tag colours using screen colours.
@@ -26,7 +29,8 @@ Let's NOT try to mimic tag colours using screen colours.
 Tags could perhaps be black on white (so they sort of look like an object to themselves)?
 
 ## Errors and warnings
-Errrors: yellow on red
+Errors: yellow on red
+
 Warnings: 
 
 
