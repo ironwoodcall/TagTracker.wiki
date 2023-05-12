@@ -8,29 +8,13 @@ If we come up with names of styles (prompt, title, normal, highlighted, tag, ...
     def title_style (text:str) -> str:
         return f"{colorama.Fore.CYAN}{colorama.Back.BLACK}{text}{colorama.Style.RESET_ALL}"
 ```
-## Prompting the user
-yellow on black
 
-## Titles
-green on black
+The most important thing seems to be the naming of the styles and when/where they're used.
 
-## Normal line items
-white on black
-
-## Highlighted line items (e.g. "Total" at bottom of a list)
-bright white on black (or cyan on black)
-
-## Tags
-Let's NOT try to mimic tag colours using screen colours.
-1. fussy
-2. uses up our entire colour palette
-3. probably not enough colours in the palette
-
-Tags could perhaps be black on white (so they sort of look like an object to themselves)?
-
-## Errors and warnings
-Errors: yellow on red
-
-Warnings: red on black
-
-
+|Style name|Used for|Possible colours|
+|---|---|---|
+|TITLE|titles of reports; one- or two-line (ok) responses|white on blue|
+|PROMPT|prompts from the system to the user|green on black|
+|HIGHLIGHT|table headers|bright cyan on black|
+|WARN|something a bit wrong (e.g. bad input, not a tag...)|bright red on black|
+|ERROR|something very wrong...?|black on red?|
