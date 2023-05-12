@@ -2,13 +2,6 @@ Ties to [issue #59](https://github.com/ironwoodcall/TagTracker/issues/59)
 
 # Proposed (draft) Style Guide for Colours
 
-## Implementation
-If we come up with names of styles (prompt, title, normal, highlighted, tag, ....) then we can make a bunch of tiny helper functions to supply the codes.  This makes it easy to adjust a style.  E.g.
-```
-    def title_style (text:str) -> str:
-        return f"{colorama.Fore.CYAN}{colorama.Back.BLACK}{text}{colorama.Style.RESET_ALL}"
-```
-
 The most important thing seems to be the naming of the styles and when/where they're used.
 
 |Style name|Used for|Possible colours|
