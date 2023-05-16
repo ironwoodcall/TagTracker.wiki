@@ -15,3 +15,8 @@ The most important thing seems to be the naming of the styles and when/where the
 |HIGHLIGHT|table headers|bright cyan on black|
 |WARN|something a bit wrong (e.g. bad input, not a tag...)|bright red on black|
 |ERROR|something very wrong...?|black on red?|
+
+
+Here is what the colours look like on the chromebook:
+
+![IMG_5819](https://github.com/ironwoodcall/TagTracker/assets/10617197/9a7e86c4-d5b0-40b4-bc83-8c01b528e712)
