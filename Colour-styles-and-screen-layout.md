@@ -21,9 +21,14 @@ The most important thing seems to be the naming of the styles and when/where the
 
 
 Here is what the colours look like on the chromebook:
+
 ![image](https://github.com/ironwoodcall/TagTracker/assets/10617197/a9e4f0b2-b4c1-4d4f-9944-25585f36f5e6)
+
 How it looks on Windows
+
 ![image](https://github.com/ironwoodcall/TagTracker/assets/10617197/4fcc4aa6-b387-4eb1-8ad1-3d8d986fd70e)
+
 How it looks in the terminal window of vscode
+
 ![image](https://github.com/ironwoodcall/TagTracker/assets/10617197/50a6d492-da95-4405-b3cc-a52bf25f0a10)
 
