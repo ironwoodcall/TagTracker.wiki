@@ -1,5 +1,8 @@
 Ties to [issue #59](https://github.com/ironwoodcall/TagTracker/issues/59)
 
+# Page size
+Chromebook has 23 lines of text.
+
 # Proposed (draft) Style Guide for Colours
 
 The most important thing seems to be the naming of the styles and when/where they're used.
