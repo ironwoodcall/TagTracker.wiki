@@ -1,4 +1,4 @@
-using TagTracker during an afternoon shift TG shared with Donna.  Used csv2tracker to convert morning gsheet, then played catch-up.
+using TagTracker during an afternoon shift TG shared with DS.  Used csv2tracker to convert morning gsheet, then played catch-up.
 
 ## Notes
 
