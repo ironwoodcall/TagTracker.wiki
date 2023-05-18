@@ -16,14 +16,17 @@ using TagTracker during an afternoon shift TG shared with Donna.  Used csv2track
 - colours went funny at some point.  This was because somehow ended up with text as 'selected' and there is specific way (click outside the selected area -- typically the far R of the screen) to make it stop
 - need to think through, document, and prob train for common workflow issues.  Noted today: 
   - checking out, discovered it wasn't checked in.
-    - <tag> to go ahead with the check in
-    - e <tag> i <estimated time in>
-    - <tag> to check out
+    - \<tag> to go ahead with the check in
+    - e \<tag> i <estimated time in>
+    - \<tag> to check out
   - checking in, tag is "unrecognized" [i.e. not in the tag cfg files]
     - right now, that's hand-edit
   - checking out, is already checked out.
 - I wanted to do "tag [time]" or tag [i|o] [time].  Why can't I?  
 - **BUG** was unable to delete tag wa7 which was checked in but not out
+
+#### PROBLEM:
+If I open a logfile from an earlier date then TT might start to muck with it, and put its own datestamp in there.  Yuck.  Maybe have TT read and write datestamp from file, and not muck with it.  Add command to set date.
 
 
 
