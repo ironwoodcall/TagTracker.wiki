@@ -24,6 +24,8 @@ using TagTracker during an afternoon shift TG shared with Donna.  Used csv2track
   - checking out, is already checked out.
 - I wanted to do "tag [time]" or tag [i|o] [time].  Why can't I?  
 - **BUG** was unable to delete tag wa7 which was checked in but not out
+- "stats" should probably default to end of day
+
 
 #### PROBLEM:
 If I open a logfile from an earlier date then TT might start to muck with it, and put its own datestamp in there.  Yuck.  Maybe have TT read and write datestamp from file, and not muck with it.  Add command to set date.
