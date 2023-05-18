@@ -1,11 +1,14 @@
 
 ```
-[gsheet --> csvc2tracker --> tt_datafile -->]
-
+[optional: gsheet --> csvc2tracker --> tt_datafile --+ ]
+                                                     |
+    +------------------------------------------------+
+    |
+    V
   tagtracker
     |
     +---> csv extracts---------------------------------------------------------------------+
-tt -+---> visits information----------------------------------------------+                |
+    +---> visits datafile-------------------------------------------------+                |
     +---> day-end summary information --------+                           |                |
                                               |                           |                |
                                               |                           |                |
@@ -20,5 +23,11 @@ manual day-end info (e.g. registrations) --> google day-end form----???-->|     
                                                                           V                V
                                                                      various csv extracts on Drive
                                                                      (or static html if required?)
+                                                                          |                |
+                                                                          |                |
+                                                                          V                V
+                                                                    audit info           city hall
+                                                                    info for             staff access
+                                                                    ipad at valet        to data
 
 ```
