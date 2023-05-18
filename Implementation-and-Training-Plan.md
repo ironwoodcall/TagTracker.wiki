@@ -1,6 +1,14 @@
 # Implementation and Training Plan 
 #### Draft
 
+## Initial comms
+- note from JP to describe 
+  - what we are doing
+  - why 
+  - approx when 
+  - when JP will next update people
+  - solicit early adopters?
+
 ## Early Adopters phase
 - approx 4 staff who will try using the system, probably with paper as backup
 - looking for bugs and usability enhancements
