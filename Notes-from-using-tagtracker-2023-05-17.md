@@ -9,7 +9,7 @@ using TagTracker during an afternoon shift TG shared with Donna.  Used csv2track
 - make "y/n" prompts always have the same default (probably "n").  Working as valet is on ones feet and glancing at the screen, very different than sitting at a desk.  Same would cut down on surprises.
 - "c" could show colour codes (w white, k black b blue, etc)
 - DS says JM would like it to list retired tags.  System can certainly do that, but what is the process to keep the retired tags config up to date?
-- able to share a drive between chromebook linux and chrombook google drive.  Put sharing to JH, TG on that folder.  **SUGGEST** moving all data files to a "data" (not "logs") folder, which is symlink to the shared area.  (That way, can remotely update configs.)  Also maybe whole TT dir, can then update the program as well.
+- able to share a drive between chromebook linux and chrombook google drive.  Put sharing to JH, TG on that folder.  **SUGGEST** moving all data files to a "data" (not "logs") folder, which is symlink to the shared area.  (That way, can remotely update configs.)  Also maybe whole TT dir, can then update the program as well.  [URL of logs data (not live)](https://drive.google.com/drive/u/0/folders/1mQPrkXWcwB_h1GvgsWa9GwI9TRtAmYg-)
 - y/n "sameness" of time confirmations:
   - when try to check something in when already have, always asks if sure.  Surely we can simply say "ignoring repeated check-in of {tag}, use 'edit' command if you really want to check it out now" if it's less than 5(?) minutes
   - lower "sameness" for y/n confirmation from 30' to 15'
