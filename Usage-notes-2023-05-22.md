@@ -1,6 +1,6 @@
-Today (Victoria Day) used TT the whole day as the primary info source.  Went well (very well), allowed staff to keep up with some very busy periods of activity.
+Today (Victoria Day) used TT the whole day as the primary info source.  Workers were ZS&JM (AM); ZS&TG (PM).  Went well (very well), its use allowed staff to keep up with some very busy periods of activity.
 
-Notes:
+Notes and ideas:
 - "q" should say if a tag is retired
 - on reports that are future-dated, say something like "there are _n_ future-dated checkouts not in these stats"
 - a "z" [for "zoltan"] report that:
