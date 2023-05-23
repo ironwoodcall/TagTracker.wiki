@@ -9,3 +9,4 @@ Notes:
 - make the colour bar on "checked out" longer (more visual differentiation between it & check-in)
 - make a transition/implementation page to keep track of which days are TT days, which Google spreadsheet days (so we know what data to put into aggregates)
 - bug #99 (minimum stays miscalculated) identified
+- makes tags uppercase (or at least allow an ability to do so)
