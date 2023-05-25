@@ -28,3 +28,6 @@ Afternoon shift, TG and ZS.  Morning used google sheets, converted to TT at shif
 ### bugs
 - allow `2400` as a valid time
 - `consistency` report has a zillion false positives when TT is set to uppercase. (Does cons report use a TrackerDay object? It should.)
+
+### trickier but worthwhile
+- the input() prompt squirts out control codes when use cursor keys (on chrmomebook. not on my python on windows). Can we do anything about that?
