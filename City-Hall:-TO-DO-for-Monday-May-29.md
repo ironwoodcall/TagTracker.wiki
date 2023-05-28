@@ -1,4 +1,8 @@
-- try `import readline`
+- add `$HOME/TagTracker` on `PATH`, probably in `.bash_profile`
+- add startup message to `.bash_profile`, something like
+  - `echo to run TagTracker enter 'startup'`
+- test startup script & that it repeats
+- (try `import readline`)
 - pull new version
 - combine different *.cfg files into `tags.txt`.  Here are the header values:
 ```
