@@ -1,9 +1,11 @@
-- add `$HOME/TagTracker` on `PATH`, probably in `.bash_profile`
+**DONE**, Monday 2023-05-29
+
+- add `$HOME/TagTracker` on `PATH`, in `.bash_profile`
 - add startup message to `.bash_profile`, something like
   - `echo to run TagTracker enter 'startup'`
 - test startup script & that it repeats
 - (try `import readline`)
-- pull new version
+- pull new version --> this was messy.
 - combine different *.cfg files into `tags.txt`.  Here are the header values:
 ```
 # Tags configuration file for TagTracker
