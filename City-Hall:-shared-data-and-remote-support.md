@@ -1,4 +1,4 @@
-Ideas on how to support/manage the City Hall instance without having to go down there all the time.
+Ideas shared (via Google Drive) folders to support remote data access & remote support.
 
 ## Shared folders
 
