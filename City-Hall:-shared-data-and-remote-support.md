@@ -32,6 +32,7 @@ Config:
     - echo (readable and writable [so can delete things] by support and coordinators)
 - replace `PUBLISH` with `SHARED` -> points to `tagracker_shared`
   - logs go into `SHARED/data`
+  - consolidated logs database goes into `SHARED/data`
   - published reports go into `SHARED/reports`.  Google Sites (or other web pages) would use this data.
   - config of course into `SHARED/config`
   - echo files go into `SHARED/echo`
