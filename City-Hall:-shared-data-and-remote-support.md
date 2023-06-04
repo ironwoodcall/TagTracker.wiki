@@ -19,8 +19,8 @@ Config:
     - an `update` command 
     - `.bash_profile`
     - TT itself when it starts up -- yuck
-    - TT's `startup` command.  :star: Bonus here would be if it checked that existed, looked for diff, stated change....
-- add a `STARTUP_MESSAGE` (or `MOTD`) var to `tt_conf.py` which TT would give on startup.  This might say for example a supported version note or who knows what.  Maybe this is better as a 'MOTD' file in config folder, which tt_conf simply looks for and inhales.  Thus, coordinators could edit it themselves to say things like "stop using yellow tags" or "contact LJ not JP this weekend".  But maybe that's silly -- after all ths workforce has Sling for all that.
+    - :start: :star: TT's `startup` command.  Bonus here would be if it checked that existed, looked for diff, stated change....
+- add a `STARTUP_MESSAGE` (or `MOTD`) var to `tt_conf.py` which TT would give on startup.  This might say for example a supported version note or who knows what.  Maybe this is better as a 'MOTD' file in config folder, which tt_conf simply looks for and inhales.  Thus, coordinators could edit it themselves to say things like "stop using yellow tags" or "contact LJ not JP this weekend".  But maybe that's silly -- after all, this workforce has Sling for all that.
 
 ## Proposal
 - currently Drive has a `PUBLISH` folder `tracker_logs`
