@@ -2,12 +2,12 @@ Ideas shared (via Google Drive) folders to support remote data access & remote s
 
 ## Shared folders
 
-Data File: 
+Data File (i.e. daily log file): 
 - Currently, TT occasionally saves a copy of its log to the `PUBLISH` folder.  
-- cautionary note: For same-day datafiles, TT reads tags lists (oversize, regular etc) from `tags.txt`, which may differ between prod (city hall) and support (JS/TG's desktops).  (For datafiles whose date does not match today, TT gets the tags lists from the datafile.)
+  - cautionary note: For same-day datafiles, TT reads tags lists (oversize, regular etc) from `tags.txt`, which may differ between prod (city hall) and support (JS/TG's desktops).  (For datafiles whose date does not match today, TT gets the tags lists from the datafile.)
 
 Echo file: 
-- [Current branch development](https://github.com/ironwoodcall/TagTracker/tree/feat/85/reporting-publishing(2)) can have  TT log every command and response to an `echo` file in `PUBLISH`. 
+- [Current branch development](https://github.com/ironwoodcall/TagTracker/tree/feat/85/reporting-publishing(2)) can have  TT log every command and response to an `echo` file in `PUBLISH`. This allows remote support staff to look over the operators' shoulder for support & troubleshooting.
 
 Config:
 - local config is currently two files, neither of which gets overwritten by a `git pull`:
