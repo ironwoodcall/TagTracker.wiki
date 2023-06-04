@@ -1,6 +1,6 @@
 Ideas shared (via Google Drive) folders to support remote data access & remote support.
 
-## Shared folders
+## Information in shared folders
 
 Data File (i.e. daily log file): 
 - Currently, TT occasionally saves a copy of its log to the `PUBLISH` folder.  
