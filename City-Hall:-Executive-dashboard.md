@@ -1,8 +1,15 @@
 # Reports for City
 
 ## Single day (reports from TagTracker)
-
-
+- text file accessible by URL
+- made up of
+  - day-end summary
+  - fullness report
+  - pretty much everything else
+- maybe csv files as well? One each for
+  - tags (ie Visits)
+  - Blocks
+  - Events
 
 ## Multi-day (reports from database)
 - (daily summary)
