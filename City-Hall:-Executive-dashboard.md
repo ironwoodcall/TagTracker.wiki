@@ -1,4 +1,36 @@
-City would like a dashboard.  How can we supply it?
+# Reports for City
+
+## Single day (reports from TagTracker)
+
+
+
+## Multi-day (reports from database)
+- (daily summary)
+- weekly summary, week-over-week
+- monthly summary
+- yearly summary
+- csv dumps of above
+- SW might need help connecting excel to db
+
+## Other
+- email (e.g. at 10AM) if previous day 
+  - broke a record for #of transactions
+  - reached 95% of estimated capacity
+    - est capacity currently 150
+    - SW said alert at 140, which is 93.3%, so ... something
+
+## Design (& implementation) issues
+- where will DB live such that SW can (ideally) do an ODBC connect 
+- maintain sanctity of the db as a persistent object
+- email: 
+  - cronjob from laptop
+  - 10am as valet is open, and probably there's wifi
+###cron jobs
+- yes could do from laptop but ... yikes
+- can we wget or curl to get the db from google drive onto a friendly neighbourhood server (e.g. grundoon), where can do cron etc etc?
+
+
+## Older email from City
 
 Email from City:
 
