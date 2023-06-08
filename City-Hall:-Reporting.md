@@ -42,7 +42,7 @@ Notes based on
 - yes could do from laptop but ... yikes
 - can we wget or curl to get the db from google drive onto a friendly neighbourhood server (e.g. grundoon), where can do cron etc etc?
   - *exciting!*: can grab raw text file from google drive with (e.g.) `wget --no-check-certificate 'https://docs.google.com/uc?export=download&id=110ViAddQyshfESFTRaXfs2wuscJW4EAo' -O audit.txt`
-  - (this from stackexchange posts [here](https://stackoverflow.com/questions/37453841/download-a-file-from-google-drive-using-wget) and [here](https://stackoverflow.com/questions/25010369/wget-curl-large-file-from-google-drive/25033499#25033499)
+  - (this from stackexchange posts [here](https://stackoverflow.com/questions/37453841/download-a-file-from-google-drive-using-wget) and [here](https://stackoverflow.com/questions/25010369/wget-curl-large-file-from-google-drive/25033499#25033499))
 
 
 ## Older email from City
