@@ -19,6 +19,9 @@ The most important thing seems to be the naming of the styles and when/where the
 |WARN|something a bit wrong (e.g. bad input, not a tag...)|bright red on black|
 |ERROR|something very wrong...?|black on red?|
 
+## Different colour palettes on different devices
+
+**_Late breaking news: Chromebook has a terminal option for "classic" colour palette that works much better than shown below_**
 
 Here is what the colours look like on the chromebook:
 
