@@ -13,9 +13,11 @@ Attributes
 - tagid
 - status [IN/IN_USE, USED/DONE/RETURNED/OUT, NEW/UNUSED, RETIRED]
 - visits[BikeVisit]
+- bike_type [R,O]
 Lower-level methods
 - start_visit( time )
 - finish_visit( time )
+  - sets status, sets time_out
 - latest_visit() -> BikeVisit
 Higher-level Methods
 - check_in( time)
@@ -30,10 +32,24 @@ Higher-level Methods
     - self.latest_visit.time_in = time
   - otherwise ERROR
 - edit_out( time )
-  - self.status must == IN
- 
+  - self.status == RETURNED
+    - v = self.latest_visit()
+    - v.time_in must be < time
+    - v.time_out = time
+  - self.status == IN
+    - v = self.latest_visit()
+    - v.time_in must be < time
+    - self.finish_visit(time) 
 - delete_in
+  - self.status == IN
+    - remove last element of visits list
+  - else error
 - delete_out
+  - self.status == RETURNED
+    - v = self.latest_visit()
+    - v.status = IN
+    - v.time_out = None
+  - else error
 ```
 
 
@@ -44,6 +60,14 @@ Higher-level Methods
 - time_in:VTime
 - time_out:VTime or ""/None
 - tagid:TagID
+
+Methods
+- __new__(tagid, time)
+  - self.seq = ...seq..
+  - self.tagid = tagid
+  - self.time_in = time
+- duration(default_time_out) -> int
+
 ```
 
 Trackerday obj
