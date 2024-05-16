@@ -8,6 +8,7 @@ Version 2 is intended to make tagtracker more usable by bike parking services th
 
 Random implementation notes
 ### BikeTag - the use of a tag
+```
 Attributes
 - tagid
 - status [IN/IN_USE, USED/DONE/RETURNED/OUT, NEW/UNUSED, RETIRED]
@@ -33,15 +34,17 @@ Higher-level Methods
  
 - delete_in
 - delete_out
+```
 
 
 
-
-BikeVisit -- a visit of a bike
+### BikeVisit -- a visit of a bike
+```
 - seq# [immutable]
 - time_in:VTime
 - time_out:VTime or ""/None
 - tagid:TagID
+```
 
 Trackerday obj
 - list/dict of visits
