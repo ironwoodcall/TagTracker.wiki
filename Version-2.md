@@ -11,7 +11,7 @@ Random implementation notes
 ```
 Attributes
 - class attribute all_tags (dict of .simple-keyed tags)
-- tagid
+- tagid (unique PK): NOTE: return self if already defined.
 - status [IN/IN_USE, USED/DONE/RETURNED/OUT, NEW/UNUSED, RETIRED]
 - visits[BikeVisit]
 - bike_type [R,O]
@@ -101,6 +101,7 @@ Trackerday obj
 TagID:
 .simple - label in its simplest form (uc & compressed)
 .comparing - folded UC and all numeric sequences made long
+__new__: return self if already defined(?)
 ```
 ## Commands and messages
 - remove option to delete "both"
