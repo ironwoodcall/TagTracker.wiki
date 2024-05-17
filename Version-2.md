@@ -10,6 +10,7 @@ Random implementation notes
 ### BikeTag - the use of a tag
 ```
 Attributes
+- class attribute all_tags (dict of .simple-keyed tags)
 - tagid
 - status [IN/IN_USE, USED/DONE/RETURNED/OUT, NEW/UNUSED, RETIRED]
 - visits[BikeVisit]
@@ -86,7 +87,8 @@ class BikeVisit:
 ```
 
 Trackerday obj
-- list/dict of visits
+- dict of visits is BikeVisit.all_visits
+- dict of all tags is BikeTag.all_tags
 
 - create list of BikeTags from list of BikeVisits
 - create list of BikeVisits from list of BikeTags
