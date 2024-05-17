@@ -56,18 +56,33 @@ Higher-level Methods
 
 ### BikeVisit -- a visit of a bike
 ```
-- seq# [immutable]
-- time_in:VTime
-- time_out:VTime or ""/None
-- tagid:TagID
 
-Methods
-- __new__(tagid, time)
-  - self.seq = ...seq..
-  - self.tagid = tagid
-  - self.time_in = time
-- duration(default_time_out) -> int
 
+class BikeVisit:
+    # Class attributes
+    all_visits = {}
+    _last_seq = 0
+
+    def __init__(self, tagid, time_in="now"):
+        # Auto-generate a unique seq number
+        self.seq = BikeVisit._last_seq
+        BikeVisit._last_seq += 1
+        self.time_in = VTime(time_in)
+        self.time_out = VTime("")  
+        self.tagid = TagID(tagid)
+        # Add the new instance to the all_visits dict
+        BikeVisit.all_visits[self.seq] = self
+
+    def delete_visit(self):
+        if self.seq in BikeVisit.all_visits:
+            del BikeVisit.all_visits[self.seq]
+
+    def duration(self, as_of_when:Vtime|str="now") ->int:
+        # Return duration (in minutes) of visit
+        as_of_when = VTime(as_of_when)
+        dur = min(as_of_when.int, time_out.int)
+        dur = dur if dur >= 0 else 0
+        return dur
 ```
 
 Trackerday obj
@@ -78,10 +93,12 @@ Trackerday obj
 
 ## Freeform tags
 
-- what is a valid tag?
-- anything that's in config
-
+- what is a valid tag?  Anything that's in config
 - fold all tags uc and compress out lead 0s in numeric sequences
-
+```
+TagID:
+.simple - label in its simplest form (uc & compressed)
+.comparing - folded UC and all numeric sequences made long
+```
 ## Commands and messages
 - remove option to delete "both"
