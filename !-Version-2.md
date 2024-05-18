@@ -4,6 +4,7 @@ Version 2 is intended to make tagtracker more usable by bike parking services th
 - allow re-use of tags (ie track visits, not tags) (issue #394)
 - reduce device dependency (could it work in a py environment on an ipad?)
 - improve ease of installation and configuration
+- Consider whether a VTime might be a datetime, not just a time.
 
 
 ## Implementation notes
