@@ -97,6 +97,7 @@ Trackerday obj
 
 - what is a valid tag?  Anything that's in config
 - fold all tags uc and compress out lead 0s in numeric sequences
+- optional re in config file to test for a valid tag format
 ```
 TagID:
 .simple - label in its simplest form (uc & compressed)
