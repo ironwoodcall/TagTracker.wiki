@@ -6,7 +6,14 @@ Version 2 is intended to make tagtracker more usable by bike parking services th
 - improve ease of installation and configuration
 
 
-Random implementation notes
+## Implementation notes
+
+- a tag 'colour' no longer has meaning since we don't know what the colours might mean
+- remove option to delete "both"
+
+
+
+
 ### BikeTag - the use of a tag
 ```
 Attributes
@@ -86,13 +93,44 @@ class BikeVisit:
         return dur
 ```
 
-Trackerday obj
-- dict of visits is BikeVisit.all_visits
+### Trackerday obj
+```
+- everything about a single day.
+- would have 100% of what is needed to create a datafile
+
+- this is more about BikeTags than BikeVisits, since tags is how the TT UI works
+
+Properties
+
+Unchanged
+.date
+.opening_time
+.closing_time
+.notes
+.registrations
+
+New or changed
+.regular_tagids, .oversize_tagids, .retired_tagids --> renamed versions of regular/oversize/retired
+.bikes_in, .bikes_out --> removed in favour of biketags dictionary
+.biketags: dict keys on tagid.simple, value is BikeTag.  This is *all* the tags that are configured for this day
+.colour_letters --> does this have meaning any more?  Maybe not. Probably remove
+.notes
+
+
+Methods
+.visits() --> return a list/dict of all the visits.
+.all_tags --> probably rename to all_tagids() -- this is going to be same ids as keys(.biketags)
+.make_fake_tag_lists() --> can we remove this?
+.fill_colour_dict_gaps() --> prob remove this too, since no longer know colours
+.lint_check() - keep.
+.earlist_event(), .latest_event(), num_later_events() -- keep.
+
+
 - dict of all tags is BikeTag.all_tags
 
 - create list of BikeTags from list of BikeVisits
 - create list of BikeVisits from list of BikeTags
-
+```
 ## Freeform tags
 
 - what is a valid tag?  Anything that's in config
@@ -104,5 +142,3 @@ TagID:
 .comparing - folded UC and all numeric sequences made long
 __new__: return self if already defined(?)
 ```
-## Commands and messages
-- remove option to delete "both"
