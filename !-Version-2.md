@@ -7,6 +7,19 @@ Version 2 is intended to make tagtracker more usable by bike parking services th
 - Consider whether a VTime might be a datetime, not just a time.
 
 
+## Commands that use a tag list
+in tag* 
+out tag*
+delete tag* in|out y
+edit tag* in|out time
+tag* 
+query tag*
+
+
+Reserved words: Tags can not have these as label:
+
+
+
 ## Implementation notes
 
 - a tag 'colour' no longer has meaning since we don't know what the colours might mean
