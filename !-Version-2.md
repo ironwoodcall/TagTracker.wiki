@@ -7,6 +7,44 @@ Version 2 is intended to make tagtracker more usable by bike parking services th
 - Consider whether a VTime might be a datetime, not just a time.
 
 
+## An Analysis() or Breakdown()
+
+This is an object that is given a TrackerDay and is made up of Snapshot (event) and Block data.
+
+It would be used for both client and cgi.
+
+
+
+
+|Block|Moment  |  |
+|---|---|---|
+|num_{reg/ovr/combined}_incoming||How many reg/ovr/ttl bikes received in period (or at moment)|
+|num_{reg/ovr/combined}_outgoing||Number of R/O/T bikes returned in period (or at moment)|
+|num_{reg/ovr/combined}_present||Count of R/O/T present (at END of period or at moment)]|
+|fullest_{reg/ovr/combined}||Maximum R/O/T fullness during period|
+|fullest_{reg/ovr/combined}_time||Time of maximum R/O/T fullness|
+|||
+
+
+DayDetail.blocks
+         .moments
+
+Detail
+
+Block:
+   .start_time
+   .num_incoming {REGULAR:xx,OVERSIZE:xx,COMBINED:xx}
+   .num_outgoing {REGULAR:xx,OVERSIZE:xx,COMBINED:xx}
+   .num_on_hand {REGULAR:xx,OVERSIZE:xx,COMBINED:xx}
+   .num_fullest {}
+   .time_fullest{}
+
+.Moment:
+   .time
+   .num_incoming{}
+   .num_outgoing{}
+   .num_on_hand{}
+
 ## Commands that use a tag list
 in tag* 
 out tag*
