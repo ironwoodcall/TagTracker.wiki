@@ -39,11 +39,11 @@ SingleDay - in web_common
 
 - SingleBlock (list of)
 
-_OneBlock - in web_block_report
+OK FOR NOW: In web_ lock_report -- local and harmless enough for now.
+- _OneBlock - in web_block_report
+- _OneDay - in web_block_report
 
-_OneDay - in web_block_report
-
-web_daterange_summaries has these.  They seem harmless enough, no change needed for now.
+OK FOR NOW: Module web_daterange_summaries has these.  They seem harmless enough, no change needed for now.
 - _DateRangeGroup - in web_period_summaries
 - _DateRangeRow - in web_period_summaries
 
