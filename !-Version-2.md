@@ -32,15 +32,19 @@ DaySummary in tt_daysummary
 - DayTotals (one of) <-- this matches a DAY row
 
 SingleBlock - in web_common
+
 BlocksSummary - in web_common
 
 SingleDay - in web_common
+
 - SingleBlock (list of)
 
 _OneBlock - in web_block_report
+
 _OneDay - in web_block_report
 
 PeriodGroup - in web_period_summaries
+
 PeriodRow - in web_period_summaries
 
 ## Implementation notes
