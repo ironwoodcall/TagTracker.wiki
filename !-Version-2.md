@@ -23,12 +23,12 @@ NOT: DayDetail - I think I managed to get rid of this one
 
 MultiDayTotals in tt_dbutil
 
-DaySummary in tt_daysummary
-
+In tt_daysummary:
+* Is DaySummary necessary?  If only used in TT client reporting or db_from_datafile then maybe not.  Once the data is in the
+database, so nlonger need the Moments in order to build the blocks.  And who uses the Moments?  Maybe a rewrite the commands function would.
+- DaySummary contains list of MomentDetail, list of PeriodDetail, one DayTotals
 - MomentDetail (list of) <-- used to build blocks, don't know if needed beyond that. remove from DaySummary?
-
-- PeriodDetail (list of) <-- this is basically a VISIT row
-
+- PeriodDetail (list of) <-- this is basically a BLOCK row
 - DayTotals (one of) <-- this matches a DAY row
 
 SingleBlock - in web_common
