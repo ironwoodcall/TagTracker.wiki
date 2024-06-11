@@ -6,64 +6,44 @@ Version 2 is intended to make tagtracker more usable by bike parking services th
 - improve ease of installation and configuration
 - Consider whether a VTime might be a datetime, not just a time.
 
+## Reporting structures
 
-## An Analysis() or Breakdown()
-
-This is an object that is given a TrackerDay and is made up of Snapshot (event) and Block data.
-
-It would be used for both client and cgi.
+I seem to have a lot of reporting classes floating around.
 
 
+### Operational
 
+TrackerDay
+BikeTag
+BikeVisit
 
-|Block|Moment  |  |
-|---|---|---|
-|num_{reg/ovr/combined}_incoming||How many reg/ovr/ttl bikes received in period (or at moment)|
-|num_{reg/ovr/combined}_outgoing||Number of R/O/T bikes returned in period (or at moment)|
-|num_{reg/ovr/combined}_present||Count of R/O/T present (at END of period or at moment)]|
-|fullest_{reg/ovr/combined}||Maximum R/O/T fullness during period|
-|fullest_{reg/ovr/combined}_time||Time of maximum R/O/T fullness|
-|||
+### Reporting
 
+NOT: DayDetail - I think I managed to get rid of this one
 
-DayDetail.blocks
-         .moments
+MultiDayTotals in tt_dbutil
 
-Detail
+DaySummary in tt_daysummary
 
-Block:
-   .start_time
-   .num_incoming {REGULAR:xx,OVERSIZE:xx,COMBINED:xx}
-   .num_outgoing {REGULAR:xx,OVERSIZE:xx,COMBINED:xx}
-   .num_on_hand {REGULAR:xx,OVERSIZE:xx,COMBINED:xx}
-   .num_fullest {}
-   .time_fullest{}
+- MomentDetail (list of) <-- used to build blocks, don't know if needed beyond that. remove from DaySummary?
 
-.Moment:
-   .time
-   .num_incoming{}
-   .num_outgoing{}
-   .num_on_hand{}
+- PeriodDetail (list of) <-- this is basically a VISIT row
 
-## Commands that use a tag list
-in tag* 
-out tag*
-delete tag* in|out y
-edit tag* in|out time
-tag* 
-query tag*
+- DayTotals (one of) <-- this matches a DAY row
 
+SingleBlock - in web_common
+BlocksSummary - in web_common
 
-Reserved words: Tags can not have these as label:
+SingleDay - in web_common
+- SingleBlock (list of)
 
+_OneBlock - in web_block_report
+_OneDay - in web_block_report
 
+PeriodGroup - in web_period_summaries
+PeriodRow - in web_period_summaries
 
 ## Implementation notes
-
-- a tag 'colour' no longer has meaning since we don't know what the colours might mean
-- remove option to delete "both"
-
-
 
 ## Freeform tags
 
@@ -76,3 +56,4 @@ TagID:
 .comparing - folded UC and all numeric sequences made long
 __new__: return self if already defined(?)
 ```
+Reserved words: Tags can not have these as label:
