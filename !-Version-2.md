@@ -43,9 +43,9 @@ _OneBlock - in web_block_report
 
 _OneDay - in web_block_report
 
-PeriodGroup - in web_period_summaries
-
-PeriodRow - in web_period_summaries
+web_daterange_summaries has these.  They seem harmless enough, no change needed for now.
+- _DateRangeGroup - in web_period_summaries
+- _DateRangeRow - in web_period_summaries
 
 ## Implementation notes
 
