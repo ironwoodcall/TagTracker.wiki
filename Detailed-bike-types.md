@@ -9,16 +9,22 @@ For efficiency, codes should be single-letter and mnemonic.  The code list would
 
 | Code | Bike Type                                      | Mnemonic/Notes       |
 |------|-----------------------------------------------|----------------------|
-|   E  | Electric regular bikes                        | E(lectric)           |
+|   E  | Electric bikes with conventional geometry                        | E(lectric)           |
 |   B  | Electric cargo bike - Bucket style            | B(ucket)             |
 |   L  | Electric cargo bike - Longtail                | L(ongtail)           |
 |   A  | Recumbent bikes or any types of adaptive bikes| A(daptive) or A(ngled-back)      |
 |   S  | Electric scooters                             | S(cooter)            |
-|   P  | Human-powered conventional bike               | P(edal-powered) -- this is the default for 'Racked' location      |
 |   C  | Human-powered cargo bike (of any style)       | C(argo)  *this one might get accidentally used a lot for an electric cargo bike. Consider another letter*            |
-|   R  | Unspecified/other racked                      | R retained for back-compatibility.                       |
-|   O  | Unspecified/other on-floor                    | O retained for back-compatibility. This is the default for 'On-floor' location     |
+|   R  | Regular (pedal-powered) bike                  | R was the code for 'regular' in previous system               |
+|   O  | Unspecified/other on-floor                    | O retained for back-compatibility. This is the default for 'On-floor' location.     |
 
+Considerations:
+
+- The more categories, the more likely bikes will be misclassified, particularly for less common types.  If there is a less-numerous category of special interest (e.g. adaptive?) then its numbers will be of low quality.
+- Additional categories?
+  - T for bike with trailer?
+  - M for monstrous (e) bikes?
+  - O would presumably also include perambulators, hoverboards, tandem bikes, mobility scooters.
 
 ***
 Old Stuff - ignore below this line.
