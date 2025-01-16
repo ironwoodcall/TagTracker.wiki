@@ -26,6 +26,12 @@ Considerations:
   - M for monstrous (e) bikes?
   - O would presumably also include perambulators, hoverboards, tandem bikes, mobility scooters.
 
+Effect on speed:
+
+Typing a code for each bike would add a small overhead to each check-in.  Typically this would not present a problem; however in high-volume times each bike gets processed (checked in and parked) in ~33 seconds.  This speed is maintainable in part because tags are pre-entered and held ready for putting onto bikes in a "who's ready first" order.  Adding a requirement that each bike be assessed in turn and a tag entered specific to that bike would probably add 10-15 seconds per bike to the check-in time.  This could be ameliorated by using default values only during these crunch times (ie R(egular) for racked and O(ther/unclassified) for on-floor), though obviously at a cost in data quality.
+
+
+
 ***
 Old Stuff - ignore below this line.
 
