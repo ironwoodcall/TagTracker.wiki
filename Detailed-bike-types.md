@@ -12,11 +12,11 @@ For efficiency, codes should be single-letter and mnemonic.  The code list would
 |   E  | E-bikes with conventional geometry                        | E(lectric)           |
 |   B  | Bucket-style e-cargo bikes            | B(ucket)             |
 |   L  | Longtail-style e-cargo bikes          | L(ongtail)           |
-|   A  | Recumbent bikes or any types of adaptive bikes| A(daptive) or A(ngled-back)   Uncommon so likely to be miscategorized.   |
+|   A  | Recumbent bikes or any types of adaptive bikes| A(daptive) or A(ngled-back)   *There are not many bikes of this type - consider not using it.*  |
 |   S  | Electric scooters                             | S(cooter)            |
-|   C  | Human-powered cargo bike (of any style)       | C(argo)  *this one might get accidentally used a lot for an electric cargo bike. Consider another letter*          Uncommon so likely to be miscategorized.  |
+|   C  | Human-powered cargo bike (of any style)       | C(argo)  *This one might get accidentally used a lot for an electric cargo bike. Consider another letter, or not using it -- there will not be many bikes of this type.* |
 |   R  | Regular (pedal-powered) bike                  | R was the code for 'regular' in previous system               |
-|   O  | Unspecified/other on-floor                    | O retained for back-compatibility. This is the default for 'On-floor' location.     |
+|   O  | Other/Uncategorized [typically on-floor]      | O retained for back-compatibility. This is the default for 'On-floor' location.     |
 
 Considerations:
 
