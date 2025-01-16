@@ -32,28 +32,4 @@ Typing a code for each bike would add a small overhead to each check-in.  Typica
 
 
 
-***
-Old Stuff - ignore below this line.
-
-- R = regular/manual
-- O = unspecified/other oversize
-- E = normal e-bike
-- C = cargo bike
-- T = bike with Trailer
-- S = scooter
-- U = unusual - eg stroller, mobility scooter, skateboard, etc (or this could be folded into 'O')
-
-
-Suggested bike types:
-
-Electric regular bikes 
-Electric cargo bike- front loader vs longtail 
-Regular cargo bike (not electric) 
-Recumbent bikes or any types of adaptive bikes 
-Electric scooters 
-
-Additional:
-
-unspecified/other racked
-unspecified/other on-floor
 
