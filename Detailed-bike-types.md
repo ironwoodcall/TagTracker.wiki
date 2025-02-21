@@ -15,6 +15,7 @@ For efficiency, codes should be single-letter and mnemonic.  The code list would
 |   A  | Recumbent bikes or any types of adaptive bikes| A(daptive) or A(ngled-back)   *There are not many bikes of this type - consider not using it.*  |
 |   S  | Electric scooters                             | S(cooter)            |
 |   C  | Human-powered cargo bike (of any style)       | C(argo)  *This one might get accidentally used a lot for an electric cargo bike. Consider another letter, or not using it -- there will not be many bikes of this type.* |
+|   T  | Any bike with a trailer attached              | T(railer)                                                          |
 |   R  | Regular (pedal-powered) bike                  | R was the code for 'regular size' in previous system               |
 |   O  | Other/Uncategorized [typically on-floor]      | O was the code for 'oversizes' in the previous system.  This is the default for 'On-floor' location.     |
 
