@@ -12,7 +12,7 @@ For efficiency, codes should be single-letter and mnemonic.  The code list would
 |   E  | E-bikes with conventional geometry                        | E(lectric)           |
 |   B  | Bucket-style e-cargo bikes            | B(ucket)             |
 |   L  | Longtail-style e-cargo bikes          | L(ongtail)           |
-|   A  | Recumbent bikes or any types of adaptive bikes| A(daptive) or A(ngled-back)   *There are not many bikes of this type - consider not using it.*  |
+|   A  | Recumbent bikes or any types of adaptive bikes| A(daptive) or A(ngled-back)  |
 |   S  | Electric scooters                             | S(cooter)            |
 |   C  | Human-powered cargo bike (of any style)       | C(argo)   |
 |   T  | Any bike with a trailer attached              | T(railer)                                                          |
