@@ -16,8 +16,8 @@ For efficiency, codes should be single-letter and mnemonic.  The code list would
 |   S  | Electric scooters                             | S(cooter)            |
 |   C  | Human-powered cargo bike (of any style)       | C(argo)   |
 |   T  | Any bike with a trailer attached              | T(railer)                                                          |
-|   R  | Regular (pedal-powered) bike                  | R was the code for 'regular size' in previous system               |
-|   O  | Other/Uncategorized [typically on-floor]      | O was the code for 'oversizes' in the previous system.  This is the default for 'On-floor' location.     |
+|   R  | Regular (pedal-powered) bike                  | R is the legacy code for 'regular size'               |
+|   O  | Other/Uncategorized [typically on-floor]      | O is the legacy code for 'oversizes'.  This is the default for 'On-floor' location.     |
 
 Considerations:
 
