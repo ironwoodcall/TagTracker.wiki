@@ -1,6 +1,6 @@
 ***Below is out of date***
 
-Current correct installation, SUPER brief:
+~~Current correct installation, SUPER brief:
 ```
 cd ~
 mkdir TagTracker
@@ -31,3 +31,4 @@ add `~/TagTracker` to your PATH
 
 
 
+~~
