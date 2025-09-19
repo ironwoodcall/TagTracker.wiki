@@ -1,4 +1,4 @@
-***Below is too brief and might even be out of date***
+***Below is out of date***
 
 Current correct installation, SUPER brief:
 ```
