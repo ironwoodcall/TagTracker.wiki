@@ -1,7 +1,10 @@
 ***Below is out of date***
+
 <del>
 Current correct installation, SUPER brief:
+</del>
 ```
+<del>
 cd ~
 mkdir TagTracker
 cd TagTracker
@@ -11,7 +14,9 @@ edit (vi or pico or whatever works for you)  tt_conf.py
 chmod +x update startup
 python3 TagTracker.py # to create the tags.txt file
 edit (with whatever) tags.txt
+</del>
 ```
+<del>
 add `~/TagTracker` to your PATH
 
 ### This is the setup section from the original README.MD and is just here for historic reference:
