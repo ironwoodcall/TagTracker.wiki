@@ -29,7 +29,7 @@ Feel free to deviate from this, it's a sort of "For Dummies" simplest install
 ### Configure the Client
 1. Create local configuration file
   - the data entry configuration file in the TagTracker/bin folder, is client_local_config.py
-  - if it's missing, ______________ (currently, make a copy of client_base_config.py, and remove the portion that does an import of client_local_config)
+  - if it's missing, create by copying the CONFIG section from client_base_config.py into a new file, client_local_config.py, in the same directory.
 2. Adjust site-specific values in the local configuration file:
    - `SITE_NAME`, `SITE_HANDLE`, and optional `DATA_OWNER` notice text.
    - Tag lists (`REGULAR_TAGS`, `OVERSIZE_TAGS`, `RETIRED_TAGS`) and colour name mappings.
