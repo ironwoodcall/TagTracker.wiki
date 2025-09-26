@@ -61,3 +61,7 @@ Feel free to deviate from this, it's a sort of "For Dummies" simplest install
 ## Web reporting
 Web reporting exposes multi-day, season, and activity and inventory reporting, and daily activity estimations through HTML pages.
 On my install, I use an apache web server on a separate linux server.
+
+**TagTracker version statement at the bottom of the web pages: for this to correctly read the git version/hash and report it,
+the repo (e.g. the 'bin' directory) must be marked as safe at the system level in git:**
+E.g. `sudo git config --system --add safe.directory /home/<whatever>/TagTracker/bin`
