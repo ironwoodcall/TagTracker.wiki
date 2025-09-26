@@ -5,6 +5,13 @@
 ### 1. Prerequisites
 - TagTracker runs in a linux environment (including Windows Subsystem for Linux).  I use Ubuntu.
 - Python 3.10 or newer (`tagtracker.py` exits if an older interpreter is used).
+- additional python packages:
+  - for CLI client:
+    - colorama (desirable but optional - supports text colouring)
+    - pyfiglet (optional - shows a splash banner at startup)
+  - for database and web reporting:
+    - numpy
+    - sklearn (part of scikit-learn - optional but required for random forest regressor estimation model to work)
 - Git access to the TagTracker repository, or a copy of this source tree.
 - Command-line access on the workstation that will host the data entry client.
 - Optional: a command-line audio player such as `mpg321` if you intend to keep sound prompts enabled (`client_base_config.py`/`client_local_config.py`).
